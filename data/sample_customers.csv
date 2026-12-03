@@ -1,0 +1,25 @@
+customer_id,name,email,phone,company,account_details,restrict_external_ai
+C101,Maya Fernandez,maya.fernandez@brightwaveretail.example.com,+1 555 0101,Brightwave Retail,Enterprise plan,no
+C102,Liam O'Connor,liam.oconnor@kestrellogistics.example.com,+1 555 0102,Kestrel Logistics,Enterprise plan,no
+C103,Sofia Rossi,sofia.rossi@alderbrookfoods.example.com,+1 555 0103,Alderbrook Foods,Business plan,no
+C104,Noah Williams,noah.williams@harborandpine.example.com,+1 555 0104,Harbor & Pine,Business plan,no
+C105,Aarav Mehta,aarav.mehta@lumenanalytics.example.com,+1 555 0105,Lumen Analytics,Enterprise plan,no
+C106,Emma Johansson,emma.johansson@fjordoutfitters.example.com,+1 555 0106,Fjord Outfitters,Starter plan,no
+C107,Oliver Schmidt,oliver.schmidt@granitehealthgroup.example.com,+1 555 0107,Granite Health Group,Enterprise plan,yes
+C108,Chloe Dubois,chloe.dubois@maplestreetbakery.example.com,+1 555 0108,Maple Street Bakery,Starter plan,no
+C109,Ethan Brooks,ethan.brooks@vectorfitness.example.com,+1 555 0109,Vector Fitness,Business plan,no
+C110,Isha Kapoor,isha.kapoor@saffrondigital.example.com,+1 555 0110,Saffron Digital,Business plan,no
+C111,Lucas Martin,lucas.martin@pioneertools.example.com,+1 555 0111,Pioneer Tools,Starter plan,no
+C112,Zara Ahmed,zara.ahmed@nimbustravel.example.com,+1 555 0112,Nimbus Travel,Enterprise plan,no
+C113,Jack Thompson,jack.thompson@redwoodbuilders.example.com,+1 555 0113,Redwood Builders,Business plan,no
+C114,Mei Chen,mei.chen@jadeinteriors.example.com,+1 555 0114,Jade Interiors,Starter plan,no
+C115,Daniel Costa,daniel.costa@marlinlegalpartners.example.com,+1 555 0115,Marlin Legal Partners,Business plan,yes
+C116,Hannah Weber,hannah.weber@copperfieldstudios.example.com,+1 555 0116,Copperfield Studios,Business plan,no
+C117,Omar Haddad,omar.haddad@duneenergy.example.com,+1 555 0117,Dune Energy,Enterprise plan,no
+C118,Priyanka Rao,priyanka.rao@orbiteducation.example.com,+1 555 0118,Orbit Education,Business plan,no
+C119,Tom Becker,tom.becker@silverlinemotors.example.com,+1 555 0119,Silverline Motors,Starter plan,no
+C120,Grace Kim,grace.kim@auroratelecom.example.com,+1 555 0120,Aurora Telecom,Enterprise plan,no
+C121,Rafael Silva,rafael.silva@cobaltmedia.example.com,+1 555 0121,Cobalt Media,Enterprise plan,no
+C122,Anya Petrova,anya.petrova@birchandco.example.com,+1 555 0122,Birch & Co,Business plan,no
+C123,Samuel Adeyemi,samuel.adeyemi@tidewaterfinance.example.com,+1 555 0123,Tidewater Finance,Business plan,no
+C124,Olivia Nguyen,olivia.nguyen@panoramaevents.example.com,+1 555 0124,Panorama Events,Starter plan,no
